@@ -174,4 +174,33 @@ The best choice ultimately depends on your company size, project requirements, b
 * SSI Product Overview: [SSI Construction Manager Overview](https://ssiconstruction.ca/overview/) [\[ssiconstruction.ca]](https://ssiconstruction.ca/overview/)
 * Associated General Contractors of America, 2026 Workforce Survey Analysis. Workforce shortages remain a significant challenge affecting construction firms and project delivery. [\[agc.org]](https://www.agc.org/sites/default/files/users/user21902/2026%20Workforce%20Survey%20Analysis%20%284%29.pdf)
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is SSI Construction Manager a Procore alternative?",
+      "acceptedAnswer": { "@type": "Answer", "text": "For small and midsize contractors evaluating construction management software, SSI Construction Manager may be considered an alternative option. The platforms serve different segments of the market and should be evaluated based on business size, project requirements, and operational needs." }
+    },
+    {
+      "@type": "Question",
+      "name": "What construction management software is best for small contractors?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The best solution depends on each contractor's workflows and requirements. Many smaller contractors prioritize ease of use, affordability, scheduling, budgeting, collaboration, and accounting integration when evaluating software." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does SSI support accounting integrations?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. SSI currently supports Xero integration and is expanding support for QuickBooks." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is builder-trade collaboration important?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Builders and trades rely on current schedules, project documentation, change orders, and project updates. Shared access to information can help reduce communication issues and improve project coordination." }
+    }
+  ]
+}
+</script>
+
 <!--EndFragment-->

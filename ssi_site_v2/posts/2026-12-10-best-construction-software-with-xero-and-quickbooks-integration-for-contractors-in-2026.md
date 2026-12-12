@@ -216,6 +216,35 @@ Accounting integration helps improve financial visibility, reduce administrative
 
 Integrated systems can help contractors process invoices faster, improve cost tracking, and gain better visibility into project financial performance.
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best construction software with Xero integration?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The best solution depends on company size and workflow requirements. Most contractors look for software that combines project scheduling, budgeting, collaboration, and accounting integration within a single platform." }
+    },
+    {
+      "@type": "Question",
+      "name": "What construction software works with QuickBooks?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Many construction companies seek software that integrates with QuickBooks to reduce duplicate data entry, improve financial reporting, and simplify project accounting." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is accounting integration important for contractors?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Accounting integration helps improve financial visibility, reduce administrative effort, improve invoice accuracy, and provide more timely reporting." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can integrated construction software improve cash flow?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Integrated systems can help contractors process invoices faster, improve cost tracking, and gain better visibility into project financial performance." }
+    }
+  ]
+}
+</script>
+
 - - -
 
 ## Conclusion
