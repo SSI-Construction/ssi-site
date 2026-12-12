@@ -98,7 +98,7 @@ Scheduling remains one of the most important drivers of project success.
 
 Construction scheduling software should help contractors:
 
-* Coordinate crews
+* Coordinate crews — see our [step-by-step construction master schedule guide](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/)
 * Manage trade contractors
 * Track milestones
 * Identify potential delays
@@ -116,7 +116,7 @@ Modern contractors increasingly seek construction software that works with Xero 
 
 ## How SSI Construction Manager Helps Builders Stay Organized
 
-SSI Construction Manager was built specifically for small and mid-sized builders, general contractors, and construction managers who need practical project controls without the complexity of enterprise-level platforms.
+SSI Construction Manager was built specifically for small and mid-sized builders, general contractors, and construction managers who need practical project controls without the complexity of enterprise-level platforms — see how it compares in our [Procore alternatives guide](/procore-alternatives/).
 
 Builders can manage:
 
@@ -137,7 +137,7 @@ This helps reduce administrative effort while improving project visibility and c
 
 ## How SSI Trade Manager Helps Trade Contractors Improve Productivity
 
-Trade contractors face unique challenges when managing labor, materials, documentation, and billing across multiple jobs.
+Trade contractors face unique challenges when managing labor, materials, documentation, and billing across multiple jobs. [SSI Trade Manager](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) was built specifically to address them.
 
 SSI Trade Manager helps streamline operations with:
 
@@ -222,7 +222,7 @@ Integrated systems can help contractors process invoices faster, improve cost tr
 
 Construction companies continue to face workforce shortages, cost pressures, and increasing project complexity. The firms that succeed in 2026 will be those that improve visibility, reduce administrative burden, and make better use of technology. Workforce shortages remain a significant challenge for contractors, while data centers, energy infrastructure, and advanced manufacturing continue to drive construction demand across North America. [\[agc.org]](https://www.agc.org/sites/default/files/users/user21902/2026%20Workforce%20Survey%20Analysis%20%284%29.pdf), [\[news.agc.org]](https://news.agc.org/economics/2026-construction-industry-outlook/), [\[dpr.com]](https://www.dpr.com/view/q3-2026-market-conditions-report)
 
-With Xero integration available today, expanding QuickBooks support, and a shared platform built for both builders and trade contractors, SSI Construction Manager and SSI Trade Manager help construction companies simplify operations, strengthen financial control, and improve project collaboration.
+With Xero integration available today, expanding QuickBooks support, and a shared platform built for both builders and trade contractors, SSI Construction Manager and SSI Trade Manager help construction companies simplify operations, strengthen financial control, and improve project collaboration. If you're evaluating SSI specifically against Procore, see our dedicated comparison: [SSI Construction Manager vs Procore](/posts/2026-12-12-ssi-construction-manager-vs-procore-which-construction-management-software-is-the-better-fit-for-small-contractors/).
 
 - - -
 

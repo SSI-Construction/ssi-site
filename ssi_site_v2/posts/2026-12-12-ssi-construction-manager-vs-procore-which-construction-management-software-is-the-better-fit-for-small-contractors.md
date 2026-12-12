@@ -23,7 +23,7 @@ layout: layout.njk
 
 Choosing construction management software is one of the most important decisions a contractor can make. The right platform can help teams stay organized, improve communication, manage costs, and maintain visibility throughout the project lifecycle.
 
-For many contractors researching construction software in 2026, two platforms often appear during the evaluation process: **Procore** and **SSI Construction Manager**.
+For many contractors researching construction software in 2026, two platforms often appear during the evaluation process: **Procore** and **SSI Construction Manager**. For the full side-by-side breakdown, see SSI's published [Procore alternatives comparison](/procore-alternatives/).
 
 The reality is that both platforms serve important roles in the construction industry. The key question is not which platform is better overall. Instead, contractors should ask:
 
@@ -107,7 +107,7 @@ This approach may be especially useful for contractors who frequently work with 
 
 As labor shortages and cost pressures continue across North America, many contractors are looking for ways to improve financial visibility and reduce administrative effort. Workforce shortages remain one of the industry's most persistent challenges, according to the Associated General Contractors of America. [\[agc.org]](https://www.agc.org/sites/default/files/users/user21902/2026%20Workforce%20Survey%20Analysis%20%284%29.pdf)
 
-SSI now supports Xero integration and is expanding QuickBooks support as part of its accounting workflow strategy.
+SSI now supports Xero integration and is expanding QuickBooks support as part of its accounting workflow strategy — see our full breakdown in [Best Construction Software With Xero and QuickBooks Integration for Contractors in 2026](/posts/2026-12-10-best-construction-software-with-xero-and-quickbooks-integration-for-contractors-in-2026/).
 
 These integrations are intended to help contractors:
 
@@ -130,7 +130,7 @@ These integrations are intended to help contractors:
 
 * You are a small or midsize contractor.
 * You want published, predictable pricing.
-* You need budgets, schedules, purchase orders, invoices, and labor tracking in one system.
+* You need budgets, schedules, purchase orders, invoices, and labor tracking in one system — see our [step-by-step construction master schedule guide](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/) for how scheduling works inside SSI.
 * You frequently collaborate with trade contractors.
 * You prefer straightforward project management workflows. [\[ssiconstruction.ca]](https://ssiconstruction.ca/), [\[ssiconstruction.ca]](https://ssiconstruction.ca/overview/)
 
@@ -164,7 +164,7 @@ Procore is widely recognized within the construction industry and is commonly as
 
 SSI Construction Manager focuses on the needs of small and midsize contractors by providing budgeting, scheduling, purchasing, invoicing, labor tracking, and trade collaboration within a single platform. [\[ssiconstruction.ca]](https://ssiconstruction.ca/), [\[ssiconstruction.ca]](https://ssiconstruction.ca/overview/)
 
-The best choice ultimately depends on your company size, project requirements, budget, and operational goals.
+The best choice ultimately depends on your company size, project requirements, budget, and operational goals. For the broader category of tools to consider, see our [Construction Management Software Guide](/construction-management-software/).
 
 - - -
 

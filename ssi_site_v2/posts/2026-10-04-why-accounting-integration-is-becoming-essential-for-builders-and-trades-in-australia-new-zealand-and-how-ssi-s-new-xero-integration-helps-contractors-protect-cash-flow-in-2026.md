@@ -89,7 +89,7 @@ SSI Construction Manager and SSI Trade Manager now sync directly with **Xero**, 
 * reduce manual data entry
 * eliminate reconciliation errors
 
-This integration is designed specifically for small‑to‑midsize builders and trades who need simple, reliable financial workflows.
+This integration is designed specifically for small‑to‑midsize builders and trades who need simple, reliable financial workflows. For the latest on QuickBooks support and how SSI compares to other platforms with accounting integration, see [Best Construction Software With Xero and QuickBooks Integration for Contractors in 2026](/posts/2026-12-10-best-construction-software-with-xero-and-quickbooks-integration-for-contractors-in-2026/).
 
 ## **QuickBooks Integration Is Now in Development**
 
