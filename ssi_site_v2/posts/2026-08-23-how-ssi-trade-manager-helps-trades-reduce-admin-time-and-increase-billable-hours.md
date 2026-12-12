@@ -200,6 +200,62 @@ This eliminates the biggest source of admin waste in construction: **miscommunic
 
 This shared‑platform ecosystem is one of SSI’s most powerful advantages — and a major reason trade companies benefit from adopting SSI Trade Manager, at a fraction of the cost of enterprise platforms (see our [Procore and Buildertrend comparison](/procore-alternatives/)).
 
+## **Frequently Asked Questions**
+
+### What is SSI Trade Manager?
+
+SSI Trade Manager is a job management platform built for trade contractors and subcontractors — electricians, plumbers, HVAC, concrete, framing, and other specialty trades. It covers job dashboards, crew scheduling, GPS‑verified time tracking, material tracking, and invoicing, and it runs on the same unified platform as [SSI Construction Manager](https://app.ssiconstruction.ca).
+
+### Is there an extra fee for trades to collaborate with a GC on SSI?
+
+No. A GC can invite any trade into their project at no additional cost, as long as the trade already has its own active SSI subscription. There are no per‑collaborator or per‑project fees on either side.
+
+### Does SSI Trade Manager include GPS‑verified time tracking?
+
+Yes, through the optional Crew Time Clock add‑on ($25 CAD/month). It gives trades mobile clock‑in/clock‑out, GPS verification, photo capture, and automatic timesheet generation tied to cost codes.
+
+### How much does SSI Trade Manager cost?
+
+SSI Trade Manager uses the same pricing as SSI Construction Manager: $60 CAD/month for an admin seat with unlimited projects, $20 CAD/month for additional user seats (free if that user already has their own SSI subscription), plus the optional $25 CAD/month Crew Time Clock add‑on. See [full pricing](/pricing/).
+
+### Can trades use SSI Trade Manager without a GC invitation?
+
+Yes. Trade companies can run their own independent job dashboard, crew scheduling, time tracking, and invoicing inside SSI Trade Manager with no GC involved. Collaboration features activate automatically once a GC using SSI Construction Manager invites that trade into a project.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is SSI Trade Manager?",
+      "acceptedAnswer": { "@type": "Answer", "text": "SSI Trade Manager is a job management platform built for trade contractors and subcontractors — electricians, plumbers, HVAC, concrete, framing, and other specialty trades. It covers job dashboards, crew scheduling, GPS-verified time tracking, material tracking, and invoicing, and it runs on the same unified platform as SSI Construction Manager." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an extra fee for trades to collaborate with a GC on SSI?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. A GC can invite any trade into their project at no additional cost, as long as the trade already has its own active SSI subscription. There are no per-collaborator or per-project fees on either side." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does SSI Trade Manager include GPS-verified time tracking?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, through the optional Crew Time Clock add-on ($25 CAD/month). It gives trades mobile clock-in/clock-out, GPS verification, photo capture, and automatic timesheet generation tied to cost codes." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does SSI Trade Manager cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "SSI Trade Manager uses the same pricing as SSI Construction Manager: $60 CAD/month for an admin seat with unlimited projects, $20 CAD/month for additional user seats (free if that user already has their own SSI subscription), plus the optional $25 CAD/month Crew Time Clock add-on." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can trades use SSI Trade Manager without a GC invitation?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Trade companies can run their own independent job dashboard, crew scheduling, time tracking, and invoicing inside SSI Trade Manager with no GC involved. Collaboration features activate automatically once a GC using SSI Construction Manager invites that trade into a project." }
+    }
+  ]
+}
+</script>
+
 ## **Conclusion: More Time Working. Less Time Administering.**
 
 Trade companies thrive when their crews are on the tools — not buried in paperwork.
