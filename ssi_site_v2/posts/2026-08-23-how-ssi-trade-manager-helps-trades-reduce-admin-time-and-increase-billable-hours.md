@@ -64,7 +64,7 @@ Trades rarely work on one job at a time. SSI Trade Manager’s **Master Schedule
 * Overlapping tasks
 * Daily and weekly workload
 
-Instead of manually coordinating schedules, the system automatically updates as jobs progress.
+Instead of manually coordinating schedules, the system automatically updates as jobs progress. For GCs building the master plan itself, see our [step-by-step guide to creating a construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/).
 
 **Result:** Less time spent scheduling. More time spent working.
 
@@ -140,7 +140,7 @@ SSI Trade Manager streamlines:
 * Labour and material summaries
 * Invoice generation
 
-With everything already tracked inside the system, invoices can be created in minutes instead of hours.
+With everything already tracked inside the system, invoices can be created in minutes instead of hours — and synced directly with [Xero](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/) to eliminate double entry.
 
 **Result:** Faster payments. Stronger cash flow.
 
@@ -198,7 +198,7 @@ This eliminates the biggest source of admin waste in construction: **miscommunic
 * More billable time for trades
 * More control for GCs
 
-This shared‑platform ecosystem is one of SSI’s most powerful advantages — and a major reason trade companies benefit from adopting SSI Trade Manager.
+This shared‑platform ecosystem is one of SSI’s most powerful advantages — and a major reason trade companies benefit from adopting SSI Trade Manager, at a fraction of the cost of enterprise platforms (see our [Procore and Buildertrend comparison](/procore-alternatives/)).
 
 ## **Conclusion: More Time Working. Less Time Administering.**
 

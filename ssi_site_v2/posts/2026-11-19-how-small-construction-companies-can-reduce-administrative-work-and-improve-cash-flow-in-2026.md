@@ -93,7 +93,7 @@ SSI Construction Manager was designed specifically for small-to-midsize builders
 
 Builders can manage:
 
-* Scheduling
+* Scheduling — see this [guide to building a construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/) for dependencies, critical path, and look-aheads
 * Budgets
 * Cost codes
 * Purchase orders
@@ -110,7 +110,7 @@ The goal is simple: reduce administrative effort while improving project visibil
 
 ## Why Trade Contractors Are Adopting SSI Trade Manager
 
-Trade contractors face many of the same challenges as builders.
+Trade contractors face many of the same challenges as builders, which is why so many are turning to [SSI Trade Manager to reduce admin time and increase billable hours](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/).
 
 Managing multiple crews, tracking labor, documenting work, and preparing invoices can create a significant administrative burden.
 
@@ -149,7 +149,7 @@ The result is fewer delays, fewer misunderstandings, and stronger collaboration.
 
 Financial accuracy is becoming increasingly important as contractors navigate tighter margins and increased competition.
 
-SSI now integrates with **Xero**, allowing contractors to synchronize accounting and project management workflows more efficiently.
+SSI now integrates with [**Xero**](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/), allowing contractors to synchronize accounting and project management workflows more efficiently.
 
 SSI is also expanding support for **QuickBooks**, giving contractors additional flexibility when selecting accounting software.
 
@@ -191,6 +191,6 @@ Construction companies cannot eliminate every challenge facing the industry, but
 
 The contractors who succeed in 2026 will be those that reduce administrative overhead, improve financial visibility, and give both office and field teams the tools they need to work efficiently.
 
-SSI Construction Manager and SSI Trade Manager were built specifically to help builders and trade contractors accomplish those goals while maintaining predictable costs, simpler workflows, and stronger project control.
+SSI Construction Manager and SSI Trade Manager were built specifically to help builders and trade contractors accomplish those goals while maintaining predictable costs, simpler workflows, and stronger project control. See this [construction management software guide](/construction-management-software/) for a broader look at what to prioritize.
 
 <!--EndFragment-->

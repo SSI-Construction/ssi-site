@@ -159,7 +159,7 @@ The technology stack on construction projects has changed more in the last decad
 
 ### Integrated construction management platforms
 
-The biggest single shift is **integration**. Tools like [SSI Construction Manager](https://app.ssiconstruction.ca) bring budget, POs, invoices, schedule, and reporting into one system, with cost codes acting as the connective tissue. Change one thing, and downstream reports update. No more reconciling three spreadsheets every Friday.
+The biggest single shift is **integration**. Tools like [SSI Construction Manager](https://app.ssiconstruction.ca) bring budget, POs, invoices, schedule, and reporting into one system, with cost codes acting as the connective tissue. Change one thing, and downstream reports update. No more reconciling three spreadsheets every Friday. See how this approach compares to enterprise systems like Procore in our [Procore alternatives guide](/procore-alternatives/).
 
 ### Building Information Modeling (BIM)
 

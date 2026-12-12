@@ -118,6 +118,6 @@ These five skills compound on each other. Organization gives you the time to com
 
 You don't have to be born with these skills. Every great construction manager built them deliberately, project by project, over years.
 
-If you're looking for a tool to support these habits — one place where the schedule, budget, POs, invoices, and reports all live together — try [SSI Construction Manager](https://app.ssiconstruction.ca). It's built by builders, for builders, and it's designed around the workflows that actually run a construction project.
+If you're looking for a tool to support these habits — one place where the schedule, budget, POs, invoices, and reports all live together — try [SSI Construction Manager](https://app.ssiconstruction.ca). It's built by builders, for builders, and it's designed around the workflows that actually run a construction project. If your trades need their own tools for scheduling, timesheets, and invoicing, see [how SSI Trade Manager helps trades reduce admin time and increase billable hours](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/).
 
 Curious about the broader role first? Start with our overview: [What is Construction Management?](/posts/2025-05-22-what-is-construction-management/)

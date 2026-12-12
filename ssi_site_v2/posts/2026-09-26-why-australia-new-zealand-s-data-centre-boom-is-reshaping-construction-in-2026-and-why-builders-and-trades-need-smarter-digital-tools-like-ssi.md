@@ -93,9 +93,9 @@ SSI Construction Manager gives builders the tools they need to manage fast‑pac
 
 ### **Key Advantages**
 
-* Master scheduling for all phases
+* Master scheduling for all phases — see this [guide to building a construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/) for dependencies, critical path, and look-aheads
 * Budget tracking tied to cost codes
-* Purchase order + invoice visibility
+* Purchase order + invoice visibility, reinforced by [SSI's new Xero integration](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/) for real-time financial tracking
 * Drawing and document control
 * Change order workflows
 * Real‑time trade progress updates
@@ -104,7 +104,7 @@ Builders can keep projects moving even when labour and materials are stretched t
 
 ## **Why SSI Trade Manager Helps Trades Deliver More Efficiently**
 
-Trades working on data centre projects need to stay organised, productive, and responsive.
+Trades working on data centre projects need to stay organised, productive, and responsive — exactly what [SSI Trade Manager helps trades achieve](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) by reducing admin time and increasing billable hours.
 
 ### **Key Advantages**
 
@@ -132,6 +132,6 @@ This reduces miscommunication — one of the biggest causes of delays on high‑
 
 Australia and New Zealand’s data centre boom is reshaping the construction landscape in 2026. With AI adoption accelerating and demand for digital infrastructure rising, builders and trades need smarter tools to manage workloads, coordinate teams, and deliver projects on time.
 
-SSI Construction Manager and SSI Trade Manager offer practical, affordable digital solutions that help contractors stay organised, productive, and competitive in one of the fastest‑growing sectors of the year.
+SSI Construction Manager and SSI Trade Manager offer practical, affordable digital solutions that help contractors stay organised, productive, and competitive in one of the fastest‑growing sectors of the year. See this [construction management software guide](/construction-management-software/) for more on choosing the right platform.
 
 <!--EndFragment-->

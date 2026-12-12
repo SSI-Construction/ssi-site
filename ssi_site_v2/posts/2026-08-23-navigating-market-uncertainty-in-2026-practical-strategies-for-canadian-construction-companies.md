@@ -46,7 +46,7 @@ This makes accurate estimating and project planning more difficult — especiall
 
 Canada continues to face a shortage of qualified tradespeople. Retirements, immigration changes, and increased demand are pushing labour costs higher and extending project timelines.
 
-Even with new immigration pathways, the gap between demand and available workers is expected to grow through 2030.
+Even with new immigration pathways, the gap between demand and available workers is expected to grow through 2030. For a deeper look at this issue, see our dedicated breakdown of [the construction labour shortage and how to stay productive despite it](/posts/2026-10-27-the-construction-labor-shortage-isnt-going-away-how-builders-and-trade-contractors-can-stay-productive-in-2026/).
 
 ### **Supply Chain Delays**
 
@@ -90,7 +90,7 @@ Energy‑efficient upgrades, green building materials, and zero‑carbon standar
 * Lock in long‑term supplier agreements
 * Pre‑purchase high‑risk materials
 * Revisit insurance valuations regularly
-* Use digital tools to track cost changes in real time
+* Use [digital tools to track cost changes in real time](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/), such as accounting integrations that sync costs as they happen
 
 ### **2. Build Flexible Financial Models**
 
@@ -114,7 +114,7 @@ A stable workforce reduces delays and improves project quality.
 
 ### **4. Leverage Technology for Efficiency**
 
-AI‑powered scheduling, IoT safety sensors, and digital project tracking help reduce risk, improve accuracy, and strengthen client confidence.
+AI‑powered scheduling, IoT safety sensors, and digital project tracking help reduce risk, improve accuracy, and strengthen client confidence. A solid [construction management software platform](/construction-management-software/) can tie these tools together, while solutions like [SSI Trade Manager help trades reduce admin time and track crews digitally](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) in real time.
 
 ### **5. Improve Project Risk Management**
 

@@ -52,6 +52,6 @@ For the budget side of this, see our guide on [mastering construction budget and
 
 [SSI Construction Manager](https://app.ssiconstruction.ca) was built around exactly this workflow: flexible budgets (CSI MasterFormat, Uniformat, or custom cost codes), schedules with dependencies and Gantt charts, purchase orders linked to cost codes, invoice tracking, and one-click PDF reports for owners and consultants — all for **$60 CAD/month flat**, with unlimited projects.
 
-Trades on your projects can join through **SSI Trade Manager** to view look-aheads, update progress, and submit invoices — at no extra cost when they're already SSI subscribers, so collaboration doesn't multiply your software spend. See [pricing](/pricing/) or [how SSI compares to Procore and Buildertrend](/procore-alternatives/).
+Trades on your projects can join through **[SSI Trade Manager](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/)** to view look-aheads, update progress, and submit invoices — at no extra cost when they're already SSI subscribers, so collaboration doesn't multiply your software spend. See [pricing](/pricing/) or [how SSI compares to Procore and Buildertrend](/procore-alternatives/).
 
 For the bigger picture on choosing construction software, see our full [Construction Management Software Guide](/construction-management-software/).

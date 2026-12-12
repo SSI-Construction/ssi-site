@@ -177,7 +177,7 @@ Manually managing fast-tracking and crashing across dozens of activities is slow
 - Linking the schedule to the **budget** so you can see the cost of crashing in real time
 - Generating **owner reports** that show original vs. current vs. forecast finish
 
-Combine this with rigorous [budget control](/posts/2025-04-25-controlling-budget-with-ssi-construction-manager/) and a tight [change control process](/posts/2025-08-17-how-to-control-changes-in-construction-projects-ssi/), and you have a project running on a single source of truth.
+Combine this with rigorous [budget control](/posts/2025-04-25-controlling-budget-with-ssi-construction-manager/) and a tight [change control process](/posts/2025-08-17-how-to-control-changes-in-construction-projects-ssi/), and you have a project running on a single source of truth. Trades using [SSI Trade Manager](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) see the same look-ahead in real time, so the field and the schedule never drift apart.
 
 ## Putting it together
 

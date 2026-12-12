@@ -89,6 +89,8 @@ Overlapping projects and labour shortages require:
 * real-time progress tracking
 * accurate task coordination
 
+This [guide to building a construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/) walks through dependencies, critical path, and look-aheads that keep overlapping projects on track.
+
 ### **2. Control Costs More Precisely**
 
 With cost escalation expected to rise in several Australian cities through 2026â€“2027, builders need:
@@ -96,6 +98,8 @@ With cost escalation expected to rise in several Australian cities through 2026â
 * budget tracking
 * cost-code mapping
 * PO-to-invoice visibility
+
+Features like [SSI's new Xero integration](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/) help connect job costing directly to accounting for real-time cash flow visibility.
 
 ### **3. Reduce Admin Time**
 
@@ -132,6 +136,8 @@ SSI Construction Manager and SSI Trade Manager are built specifically for smallâ
 * Faster invoicing
 * Crew scheduling
 
+See how [SSI Trade Manager helps trades reduce admin time and increase billable hours](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) in practice.
+
 ### **Unified Platform Advantage**
 
 Builders and trades collaborate on the same system â€” no syncing, no exporting, no confusion.
@@ -142,6 +148,6 @@ This is exactly what AUS/NZ contractors need during a period of high demand, tig
 
 Construction in Australia and New Zealand is being reshaped by overlapping major projects, labour shortages, uneven regional recovery, and rising cost pressures. Builders and trades who adopt practical digital tools will be better equipped to manage workloads, control costs, and deliver projects more reliably in 2026.
 
-SSI Construction Manager and SSI Trade Manager offer a simple, affordable way for contractors to stay productive and competitive in a rapidly changing market.
+SSI Construction Manager and SSI Trade Manager offer a simple, affordable way for contractors to stay productive and competitive in a rapidly changing market. For help choosing the right platform, see this [construction management software guide](/construction-management-software/).
 
 <!--EndFragment-->

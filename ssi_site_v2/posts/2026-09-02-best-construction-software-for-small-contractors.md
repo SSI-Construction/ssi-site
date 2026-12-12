@@ -31,7 +31,7 @@ Before you commit to any construction software, run it through these questions:
 2. **Does the price change if I run five projects instead of one?** It shouldn't.
 3. **Can I actually try it before paying?** Look for a real free trial, not a sales-gated demo.
 4. **Does it support the budget format I already use** — CSI MasterFormat, Uniformat, or my own cost codes — or does it force me into one system?
-5. **Can my trades and subcontractors collaborate without a separate license fee per person?**
+5. **Can my trades and subcontractors collaborate without a separate license fee per person?** Tools like [SSI Trade Manager](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) let trades join the same project without added per-seat costs.
 6. **Can I generate a clean report for an owner or lender in one click**, or do I still need Excel to make it presentable?
 
 ## Why enterprise tools are often the wrong fit

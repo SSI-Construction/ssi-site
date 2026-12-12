@@ -43,6 +43,6 @@ Manually rebuilding a lender report every draw period is slow and error-prone, e
 
 ## Where SSI Construction Manager helps
 
-[SSI Construction Manager](https://app.ssiconstruction.ca) links every purchase order and invoice back to its cost code automatically, so **one-click PDF reports** for owners, consultants, and lenders are always current — no manual reconciliation before a draw deadline. Learn more about the budget workflow behind this in [Controlling Your Construction Budget with SSI Construction Manager](/posts/2025-04-25-controlling-budget-with-ssi-construction-manager/), or see [full pricing](/pricing/).
+[SSI Construction Manager](https://app.ssiconstruction.ca) links every purchase order and invoice back to its cost code automatically, so **one-click PDF reports** for owners, consultants, and lenders are always current — no manual reconciliation before a draw deadline, especially now that invoices can sync directly with [SSI's Xero integration](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/). Learn more about the budget workflow behind this in [Controlling Your Construction Budget with SSI Construction Manager](/posts/2025-04-25-controlling-budget-with-ssi-construction-manager/), or see [full pricing](/pricing/).
 
 For the bigger picture on what to look for in construction software, see our [Construction Management Software Guide](/construction-management-software/).

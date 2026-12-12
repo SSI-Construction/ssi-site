@@ -61,7 +61,7 @@ When evaluating construction project management software, there are several crit
 
 ### Project Scheduling
 
-Construction scheduling remains one of the most important functions of any software platform.
+Construction scheduling remains one of the most important functions of any software platform. This [guide to building a construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/) breaks down dependencies, critical path, look-aheads, and Gantt export in detail.
 
 The best construction scheduling software allows contractors to:
 
@@ -162,7 +162,7 @@ Unlike many construction software solutions that require extensive implementatio
 
 Most project management platforms are built primarily for builders.
 
-SSI Trade Manager was created specifically for trade contractors.
+SSI Trade Manager was created specifically for trade contractors, as outlined in this look at [how SSI Trade Manager helps trades reduce admin time and increase billable hours](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/).
 
 Whether you're managing electrical, plumbing, HVAC, concrete, framing, roofing, or specialty trades, SSI Trade Manager helps crews stay organized and productive.
 
@@ -203,7 +203,7 @@ The result is fewer delays, fewer misunderstandings, and better project outcomes
 
 Financial visibility is becoming increasingly important as construction companies face rising labour costs and tighter margins.
 
-SSI now includes Xero integration, helping contractors:
+SSI now includes [Xero integration](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/), helping contractors:
 
 * Sync invoices
 * Reduce manual data entry
@@ -222,7 +222,7 @@ The best software combines scheduling, budgeting, document management, trade col
 
 ### Is there an affordable alternative to Procore?
 
-Many small and midsize contractors look for affordable construction management software that provides strong project controls without enterprise pricing or complicated implementations.
+Many small and midsize contractors look for affordable construction management software that provides strong project controls without enterprise pricing or complicated implementations. This [comparison of SSI versus Procore](/procore-alternatives/) breaks down the differences in pricing and features.
 
 ### What construction software works with Xero?
 

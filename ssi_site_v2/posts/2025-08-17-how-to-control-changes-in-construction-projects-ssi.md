@@ -92,7 +92,7 @@ Manual change control on spreadsheets and emails will fail at scale. Modern cons
 - Storing **PDFs of CORs, pricing, and approvals** so the audit trail is intact
 - Generating **owner reports** that show base contract, approved changes, pending changes, and projected cost-to-finish
 
-For the budget side of this discipline, see [Controlling Your Construction Budget with SSI Construction Manager](/posts/2025-04-25-controlling-budget-with-ssi-construction-manager/) and our deeper strategy in [Mastering Construction Budget and Cost Management](/posts/2025-06-22-mastering-construction-budget-and-cost-management-strategies-for-profitable-projects/).
+For the budget side of this discipline, see [Controlling Your Construction Budget with SSI Construction Manager](/posts/2025-04-25-controlling-budget-with-ssi-construction-manager/) and our deeper strategy in [Mastering Construction Budget and Cost Management](/posts/2025-06-22-mastering-construction-budget-and-cost-management-strategies-for-profitable-projects/). For the full category, see our [Construction Management Software Guide](/construction-management-software/), including how SSI compares to [Procore](/procore-alternatives/) for smaller teams.
 
 ### 5. Build in flexibility and contingency
 

@@ -72,7 +72,7 @@ Key capabilities include:
 
 ### Centralized Project Scheduling
 
-Builders can coordinate multiple projects from a single platform, helping reduce downtime and scheduling conflicts.
+Builders can coordinate multiple projects from a single platform, helping reduce downtime and scheduling conflicts. This [guide to building a construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/) covers dependencies, critical path, and look-aheads in detail.
 
 ### Better Cost Control
 
@@ -94,7 +94,7 @@ By eliminating manual processes, builders can manage more projects with fewer ad
 
 Trade contractors face additional challenges when labor is difficult to find.
 
-Every hour spent on administration is an hour that cannot be billed to a project.
+Every hour spent on administration is an hour that cannot be billed to a project. This [deeper look at how SSI Trade Manager helps trades reduce admin time and increase billable hours](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) breaks down exactly where those hours are recovered.
 
 SSI Trade Manager helps contractors reduce administrative workload through:
 
@@ -120,7 +120,7 @@ Labor and project activity are already captured inside the platform, reducing in
 
 With margins under pressure, accurate financial reporting is more important than ever.
 
-SSI's new Xero integration allows contractors to:
+SSI's new [Xero integration](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/) allows contractors to:
 
 * Sync invoices directly with Xero
 * Reduce duplicate data entry
@@ -149,6 +149,6 @@ Technology alone doesn't solve labor shortages, but it does help contractors acc
 
 The labor shortage continues to be one of the biggest challenges facing the North American construction industry. Builders and trade contractors who invest in better scheduling, communication, cost tracking, and workforce management will be better positioned to remain profitable and competitive.
 
-SSI Construction Manager and SSI Trade Manager provide practical tools that help contractors reduce administrative burden, improve project visibility, and maximize workforce productivity in an increasingly competitive market.
+SSI Construction Manager and SSI Trade Manager provide practical tools that help contractors reduce administrative burden, improve project visibility, and maximize workforce productivity in an increasingly competitive market. For a broader overview of what to evaluate in a platform, see this [construction management software guide](/construction-management-software/).
 
 <!--EndFragment-->

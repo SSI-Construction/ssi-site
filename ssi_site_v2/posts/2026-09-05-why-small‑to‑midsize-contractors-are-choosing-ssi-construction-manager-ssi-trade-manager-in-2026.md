@@ -74,7 +74,7 @@ Popular with homebuilders and remodelers. **Where SSI wins:** Lower cost footpri
 
 ### **Procore / Autodesk Construction Cloud**
 
-Enterprise‑grade systems with deep integrations. **Where SSI wins:** Affordability, simplicity, and suitability for small‑to‑midsize contractors who find enterprise platforms overwhelming.
+Enterprise‑grade systems with deep integrations. **Where SSI wins:** Affordability, simplicity, and suitability for small‑to‑midsize contractors who find enterprise platforms overwhelming. See our full [Procore alternatives comparison](/procore-alternatives/) for a detailed breakdown.
 
 ## **Key Benefits of SSI Construction Manager**
 
@@ -105,7 +105,7 @@ POs connect directly to budgets and cost codes, giving contractors real‑time v
 
 GCs can issue, approve, and track change orders digitally, reducing disputes and improving transparency.
 
-## **Key Benefits of SSI Trade Manager**
+## **Key Benefits of [SSI Trade Manager](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/)**
 
 ### **1. Crew Time Clock With GPS**
 
@@ -123,7 +123,7 @@ Reduce lost tools, duplicate purchases, and unbilled materials.
 
 Because labour and materials are already tracked, invoices can be generated in minutes.
 
-### **5. Master Schedule for All Crews**
+### **5. [Master Schedule for All Crews](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/)**
 
 Trades see daily workload, job priorities, overlapping tasks, and crew availability.
 
@@ -166,6 +166,6 @@ If your business needs:
 * Seamless GC‑trade collaboration
 * Predictable monthly pricing
 
-SSI is one of the strongest construction software options available in 2026.
+SSI is one of the strongest construction software options available in 2026. For a broader look at what to evaluate across the market, see our [Construction Management Software Guide](/construction-management-software/).
 
 <!--EndFragment-->

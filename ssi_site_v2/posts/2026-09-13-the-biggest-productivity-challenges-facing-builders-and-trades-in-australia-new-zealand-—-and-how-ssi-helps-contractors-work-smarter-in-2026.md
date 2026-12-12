@@ -23,7 +23,7 @@ layout: layout.njk
 
 Builders and trade subcontractors across Australia and New Zealand are under increasing pressure to deliver projects faster, coordinate multiple crews, and keep up with rising client expectations. Labour shortages, tighter schedules, and growing documentation requirements are making productivity one of the biggest challenges in the construction sector.
 
-Digital tools like SSI Construction Manager and SSI Trade Manager are helping builders and trades work smarter by reducing admin time, improving communication, and strengthening project visibility.
+Digital tools like [SSI Construction Manager](/construction-management-software/) and [SSI Trade Manager](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) are helping builders and trades work smarter by reducing admin time, improving communication, and strengthening project visibility.
 
 ## **1. Labour Shortages Are Slowing Down Projects**
 
@@ -53,7 +53,7 @@ This admin burden reduces billable output and slows down project delivery.
 * digital timesheets
 * GPS‑verified time clock
 * automatic job logs
-* fast invoicing
+* fast [invoicing](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/)
 * centralised project documentation
 
 Trades spend more time working and less time filling out forms.
@@ -91,7 +91,7 @@ Overlapping tasks, unclear priorities, and shifting timelines can cause:
 
 ### **How SSI helps**
 
-Builders get a master schedule. Trades get a crew schedule. Both update automatically as work progresses.
+Builders get a [master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/). Trades get a crew schedule. Both update automatically as work progresses.
 
 This keeps everyone aligned and reduces costly downtime.
 

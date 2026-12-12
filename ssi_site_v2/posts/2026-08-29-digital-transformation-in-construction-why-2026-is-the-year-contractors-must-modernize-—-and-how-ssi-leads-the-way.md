@@ -27,7 +27,7 @@ The construction industry is undergoing one of the biggest shifts in its history
 
 General contractors and trade companies across Canada are adopting digital tools to streamline workflows, reduce admin time, improve communication, and deliver projects faster. And at the center of this shift is modern construction management software.
 
-SSI Construction Manager and SSI Trade Manager were built specifically for this new digital era — giving contractors a unified platform that simplifies project delivery, strengthens collaboration, and increases billable output.
+SSI Construction Manager and SSI Trade Manager were built specifically for this new digital era — giving contractors a unified platform that simplifies project delivery, strengthens collaboration, and increases billable output. For a broader look at what to prioritize, check out our [construction management software guide](/construction-management-software/).
 
 ## **Why Digital Transformation Matters in 2026**
 
@@ -87,7 +87,7 @@ Everything is organized and accessible from one place.
 
 ### **2. Automated Scheduling**
 
-SSI updates schedules automatically as tasks are completed, materials arrive, or trades submit progress.
+SSI updates schedules automatically as tasks are completed, materials arrive, or trades submit progress. For a walkthrough of building out dependencies and a critical path, see our [guide to creating a construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/).
 
 ### **3. Digital Document Control**
 
@@ -110,7 +110,7 @@ Labour, materials, and trade invoices are tied directly to each job, giving GCs 
 
 # **How SSI Supports Digital Transformation for Trade Companies**
 
-SSI Trade Manager helps trades eliminate admin waste and increase billable hours.
+SSI Trade Manager helps trades eliminate admin waste and increase billable hours. Our [deep dive on how SSI Trade Manager reduces admin time and increases billable hours](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) covers these benefits in more detail.
 
 ### **1. Digital Time Clock With GPS**
 
@@ -150,7 +150,7 @@ This reduces downtime and increases billable output.
 
 Most construction software forces GCs and trades to use separate systems that don’t communicate.
 
-SSI does the opposite.
+SSI does the opposite — delivering enterprise‑grade functionality without the enterprise complexity or cost of platforms like Procore. See how [SSI compares as a Procore alternative](/procore-alternatives/) for GCs and trades looking to modernize affordably.
 
 ### **Both SSI Construction Manager and SSI Trade Manager run on the same unified platform.**
 

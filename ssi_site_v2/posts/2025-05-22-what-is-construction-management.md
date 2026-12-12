@@ -133,7 +133,7 @@ A modern tool like [SSI Construction Manager](https://app.ssiconstruction.ca) gi
 - One-click PDF reports for owners and consultants
 - Email reminders to trades before their tasks start
 
-That integration is the real game changer. Instead of reconciling spreadsheets every Friday, the data is already connected — change one thing and the dependent reports update.
+That integration is the real game changer. Instead of reconciling spreadsheets every Friday, the data is already connected — change one thing and the dependent reports update. If you're comparing options against larger enterprise platforms, see how SSI stacks up in our [Procore alternatives guide](/procore-alternatives/).
 
 ## Final thoughts
 

@@ -65,7 +65,7 @@ With uneven residential activity and selective commercial pipelines, builders mu
 * purchase orders
 * invoices
 
-Accounting integration ensures accuracy across both project and financial systems.
+Accounting integration ensures accuracy across both project and financial systems. Pairing that financial discipline with a well‑built [construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/) keeps both the money and the timeline under control.
 
 ### **4. Trades Need Faster, More Accurate Invoicing**
 
@@ -76,7 +76,7 @@ Trades are stretched across multiple jobs and need:
 * job logs
 * quick invoice generation
 
-Syncing directly to Xero — and soon QuickBooks — eliminates double entry and reduces errors.
+Syncing directly to Xero — and soon QuickBooks — eliminates double entry and reduces errors. [SSI Trade Manager](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) already gives trades automatic timesheets and job logs; syncing that activity straight into Xero removes the last manual step.
 
 ## **Introducing SSI’s New Xero Integration**
 
@@ -117,7 +117,7 @@ Builders and trades across Australia and New Zealand need tools that help them:
 * simplify compliance
 * modernise without complexity
 
-SSI’s accounting integrations deliver exactly that — with predictable pricing and workflows built for real contractors, not enterprise IT teams.
+SSI’s accounting integrations deliver exactly that — with predictable pricing and workflows built for real contractors, not enterprise IT teams. For the full picture on what to look for in a platform, see our [Construction Management Software Guide](/construction-management-software/), including how SSI compares to enterprise tools like [Procore](/procore-alternatives/) on cost and complexity.
 
 ## **Conclusion**
 

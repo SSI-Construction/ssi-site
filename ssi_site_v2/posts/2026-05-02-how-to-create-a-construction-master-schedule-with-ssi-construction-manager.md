@@ -70,7 +70,7 @@ In the **Schedule** sub-tab, add a row for each major activity. The core columns
 | **% Complete** | 0–100 |
 | **Resource Assigned** | Trade or person responsible |
 
-There are also advanced columns (notification email, CC email, lead time) that let SSI email reminders before tasks start — useful for trade coordination. Toggle **Show Advanced Columns** to expose them.
+There are also advanced columns (notification email, CC email, lead time) that let SSI email reminders before tasks start — useful for trade coordination. Toggle **Show Advanced Columns** to expose them. Once your trades are working inside [SSI Trade Manager](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/), they see the same look-ahead in real time, so the field and the schedule never drift apart.
 
 ### Naming convention tip
 
@@ -164,10 +164,10 @@ After copying, run **Auto Schedule** in the target project to recalculate dates 
 ## Why use SSI Construction Manager for scheduling?
 
 - **Built for builders.** Working-day math, company holidays, dependencies, and the critical path — without the licensing cost or learning curve of enterprise tools.
-- **Integrated with your budget, POs, and invoices.** Your schedule lives in the same project as your divisional cost breakdown and procurement, so the team works from one source.
+- **Integrated with your budget, POs, and invoices.** Your schedule lives in the same project as your divisional cost breakdown and procurement, so the team works from one source — including invoices that can sync directly with [Xero](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/).
 - **Fast field outputs.** PDF look-ahead, PDF Gantt, and Excel exports are one click away.
 - **Email reminders.** Notify trades before their tasks start so the field stays ahead of you.
-- **Affordable.** No per-seat enterprise pricing.
+- **Affordable.** No per-seat enterprise pricing — see how SSI stacks up against larger platforms in our [Procore alternatives guide](/procore-alternatives/).
 
 ## Get started
 

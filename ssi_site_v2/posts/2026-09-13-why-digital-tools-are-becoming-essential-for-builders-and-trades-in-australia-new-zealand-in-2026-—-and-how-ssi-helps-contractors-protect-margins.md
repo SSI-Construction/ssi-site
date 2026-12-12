@@ -29,13 +29,13 @@ Builders and trade subcontractors across Australia and New Zealand are entering 
 
 In this environment, digital tools are no longer optional — they’re becoming essential for protecting margins, improving productivity, and keeping projects moving.
 
-SSI Construction Manager and SSI Trade Manager were built specifically for small‑to‑midsize builders and trades who need simple, affordable software that improves project control without the complexity of enterprise systems.
+SSI Construction Manager and SSI Trade Manager were built specifically for small‑to‑midsize builders and trades who need simple, affordable software that improves project control without the complexity of enterprise systems. For a broader look at what to prioritise when evaluating platforms, see this [construction management software guide](/construction-management-software/).
 
 ## **The Pressure on Builders and Trades Is Increasing**
 
 ### **1. Cost pressures are reshaping profitability**
 
-Across New Zealand and Australia, builders report rising labour costs, elevated material prices, and tighter tender competition. Even with strong pipelines, many firms expect margins to decline over the next 12 months.
+Across New Zealand and Australia, builders report rising labour costs, elevated material prices, and tighter tender competition. Even with strong pipelines, many firms expect margins to decline over the next 12 months. Tighter integration between job costing and accounting — such as [SSI's new Xero integration](/posts/2026-10-04-why-accounting-integration-is-becoming-essential-for-builders-and-trades-in-australia-new-zealand-and-how-ssi-s-new-xero-integration-helps-contractors-protect-cash-flow-in-2026/) — is giving builders clearer real‑time visibility into where margins are being eroded.
 
 ### **2. Infrastructure work is booming — but requires discipline**
 
@@ -100,7 +100,7 @@ SSI Trade Manager includes:
 * material tracking
 * fast invoicing
 
-This helps trades protect margins and reduce admin time — critical during labour shortages.
+This helps trades protect margins and reduce admin time — critical during labour shortages. For a deeper look at how these tools cut admin workload, read more on [how SSI Trade Manager helps trades reduce admin time and increase billable hours](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/).
 
 ### **4. Predictable Pricing for Small‑to‑Midsize Companies**
 
@@ -111,6 +111,6 @@ Unlike enterprise platforms, SSI offers:
 * no forced annual contracts
 * no expensive seat tiers
 
-This makes digital adoption accessible for builders and trades who need cost certainty.
+This makes digital adoption accessible for builders and trades who need cost certainty — a key reason many are exploring [affordable Procore alternatives](/procore-alternatives/) rather than committing to enterprise‑priced platforms.
 
 <!--EndFragment-->

@@ -26,7 +26,7 @@ The construction industry in 2026 is moving faster than ever. Projects are large
 
 With search volume for **construction management software** skyrocketing this year, it’s clear that contractors across Canada are actively looking for better tools to manage jobs, crews, schedules, documents, and communication.
 
-SSI Construction Manager and SSI Trade Manager were built specifically for this new era of construction — giving GCs and trades a shared platform that eliminates admin waste, improves collaboration, and keeps projects moving smoothly.
+SSI Construction Manager and SSI Trade Manager were built specifically for this new era of construction — giving GCs and trades a shared platform that eliminates admin waste, improves collaboration, and keeps projects moving smoothly. For a broader overview of what to look for, see our [construction management software guide](/construction-management-software/).
 
 Below is why construction management software is now essential, and how SSI delivers the features contractors actually need.
 
@@ -88,7 +88,7 @@ Everything is centralized — no more chasing information.
 
 ### **2. Real‑Time Scheduling**
 
-SSI automatically updates schedules as tasks are completed, materials arrive, or trades submit progress.
+SSI automatically updates schedules as tasks are completed, materials arrive, or trades submit progress. Our [step-by-step guide to building a construction master schedule](/posts/2026-05-02-how-to-create-a-construction-master-schedule-with-ssi-construction-manager/) walks through dependencies, critical path, and look‑aheads in detail.
 
 ### **3. Document & Drawing Control**
 
@@ -111,7 +111,7 @@ Labour, materials, and trade invoices are tied directly to each job, giving GCs 
 
 # **How SSI Trade Manager Helps Trades Increase Billable Hours**
 
-Trade companies lose hours every week to admin tasks. SSI Trade Manager eliminates that waste.
+Trade companies lose hours every week to admin tasks. SSI Trade Manager eliminates that waste, and our [article on how SSI Trade Manager reduces admin time and increases billable hours](/posts/2026-08-23-how-ssi-trade-manager-helps-trades-reduce-admin-time-and-increase-billable-hours/) breaks down exactly how.
 
 ### **1. Crew Time Clock With GPS**
 
@@ -149,7 +149,7 @@ This reduces downtime and increases billable output.
 
 # **The SSI Advantage: Seamless Collaboration Between GCs and Trades**
 
-This is where SSI stands out from every other construction platform.
+This is where SSI stands out from every other construction platform, including larger enterprise systems — see how [SSI compares as a Procore alternative](/procore-alternatives/) for GCs and trades who want powerful tools without the enterprise price tag.
 
 ### **Both apps run on the same unified platform.**
 
